@@ -29,9 +29,10 @@ export default function LocalePicker({ value, onChange }: LocalePickerProps) {
   }, []);
 
   useEffect(() => {
+    if (!open) return;
     document.addEventListener("mousedown", handleClickOutside);
     return () => document.removeEventListener("mousedown", handleClickOutside);
-  }, [handleClickOutside]);
+  }, [open, handleClickOutside]);
 
   return (
     <div ref={ref} className="relative">
