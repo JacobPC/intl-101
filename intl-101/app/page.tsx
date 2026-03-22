@@ -24,7 +24,7 @@ const valueProps = [
   {
     title: "Comprehensive",
     description:
-      "10 APIs covering dates, numbers, currencies, lists, relative time, sorting, segmentation, and beyond.",
+      "9 APIs covering dates, numbers, currencies, lists, relative time, sorting, segmentation, and beyond.",
     icon: "🧰",
   },
 ];
@@ -62,8 +62,6 @@ function getExample(slug: string): string {
       return (
         new Intl.DisplayNames("en", { type: "region" }).of("JP") ?? "Japan"
       );
-    case "locale":
-      return new Intl.Locale("ja-JP").language + " / " + new Intl.Locale("ja-JP").region;
     case "duration-format": {
       try {
         // DurationFormat may not be available in all runtimes
@@ -137,7 +135,7 @@ export default function Home() {
       <section className="px-6 py-16 md:py-24">
         <div className="mx-auto max-w-6xl">
           <h2 className="text-2xl md:text-3xl font-bold text-center mb-4">
-            10 APIs, one standard
+            9 APIs, one standard
           </h2>
           <p className="text-center text-zinc-400 mb-12 max-w-xl mx-auto">
             Click any card to open its interactive playground with live examples

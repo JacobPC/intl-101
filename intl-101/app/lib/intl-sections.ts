@@ -6,17 +6,12 @@ export interface IntlSection {
 }
 
 export const intlSections: IntlSection[] = [
+  // --- Dates ---
   {
     slug: "date-time-format",
     title: "DateTimeFormat",
     description: "Format dates and times for any locale",
     icon: "calendar",
-  },
-  {
-    slug: "number-format",
-    title: "NumberFormat",
-    description: "Format numbers, currencies, and percentages",
-    icon: "hash",
   },
   {
     slug: "relative-time-format",
@@ -25,22 +20,24 @@ export const intlSections: IntlSection[] = [
     icon: "clock",
   },
   {
+    slug: "duration-format",
+    title: "DurationFormat",
+    description: "Format time durations for any locale",
+    icon: "timer",
+  },
+  // --- Numbers ---
+  {
+    slug: "number-format",
+    title: "NumberFormat",
+    description: "Format numbers, currencies, and percentages",
+    icon: "hash",
+  },
+  // --- Words ---
+  {
     slug: "list-format",
     title: "ListFormat",
     description: "Join lists with proper conjunctions",
     icon: "list",
-  },
-  {
-    slug: "plural-rules",
-    title: "PluralRules",
-    description: "Determine plural categories for a locale",
-    icon: "layers",
-  },
-  {
-    slug: "collator",
-    title: "Collator",
-    description: "Compare and sort strings by locale rules",
-    icon: "arrow-down-az",
   },
   {
     slug: "segmenter",
@@ -49,21 +46,22 @@ export const intlSections: IntlSection[] = [
     icon: "scissors",
   },
   {
+    slug: "collator",
+    title: "Collator",
+    description: "Compare and sort strings by locale rules",
+    icon: "arrow-down-az",
+  },
+  {
+    slug: "plural-rules",
+    title: "PluralRules",
+    description: "Determine plural categories for a locale",
+    icon: "layers",
+  },
+  // --- Meta ---
+  {
     slug: "display-names",
     title: "DisplayNames",
     description: "Translate language, region, and script names",
     icon: "globe",
-  },
-  {
-    slug: "locale",
-    title: "Locale",
-    description: "Parse and manipulate locale identifiers",
-    icon: "map-pin",
-  },
-  {
-    slug: "duration-format",
-    title: "DurationFormat",
-    description: "Format time durations for any locale",
-    icon: "timer",
   },
 ];
