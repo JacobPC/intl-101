@@ -89,7 +89,7 @@ export function NumberFormatPlayground() {
       opts.notation = notation as Intl.NumberFormatOptions["notation"];
     }
     opts.minimumFractionDigits = minFractionDigits;
-    opts.maximumFractionDigits = maxFractionDigits;
+    opts.maximumFractionDigits = Math.max(maxFractionDigits, minFractionDigits);
     return opts;
   }, [style, currency, currencyDisplay, unit, unitDisplay, notation, minFractionDigits, maxFractionDigits]);
 

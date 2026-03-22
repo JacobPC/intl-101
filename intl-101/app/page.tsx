@@ -57,7 +57,7 @@ function getExample(slug: string): string {
     case "collator":
       return `["z","a","ä"] → ${JSON.stringify(["z", "a", "ä"].sort(new Intl.Collator("de").compare))}`;
     case "segmenter":
-      return `"Hello world" → ${new Intl.Segmenter("en", { granularity: "word" }).segment("Hello world")[Symbol.iterator] ? "2 words" : "segments"}`;
+      return `"Hello world" → ${[...new Intl.Segmenter("en", { granularity: "word" }).segment("Hello world")].filter(s => s.isWordLike).length} words`;
     case "display-names":
       return (
         new Intl.DisplayNames("en", { type: "region" }).of("JP") ?? "Japan"
