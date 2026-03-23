@@ -48,6 +48,17 @@ export function SegmenterPlayground() {
       result={result}
       code={code}
     >
+      {/* Real-world use cases */}
+      <div className="rounded-xl border border-border bg-zinc-800/50 p-4 -mt-1">
+        <p className="text-xs font-semibold text-accent uppercase tracking-wider mb-2">Why use this?</p>
+        <ul className="space-y-2 text-sm text-zinc-300">
+          <li><span className="text-output font-medium">Search highlighting</span> — Split user queries and highlight matching words in results, even in languages without spaces (Chinese, Japanese, Thai).</li>
+          <li><span className="text-output font-medium">Character counters</span> — Count actual characters (graphemes) not code units. <code className="text-xs font-mono text-zinc-400">&quot;👨‍👩‍👧‍👦&quot;.length</code> is 11, but Segmenter correctly says 1.</li>
+          <li><span className="text-output font-medium">Text truncation</span> — Truncate text at word or sentence boundaries instead of cutting mid-word: <code className="text-xs font-mono text-zinc-400">&quot;Hello wo...&quot;</code> → <code className="text-xs font-mono text-zinc-400">&quot;Hello...&quot;</code></li>
+          <li><span className="text-output font-medium">Word count</span> — Accurate word counts across all languages, including CJK where <code className="text-xs font-mono text-zinc-400">str.split(&quot; &quot;)</code> doesn&apos;t work.</li>
+        </ul>
+      </div>
+
       <LocalePicker value={locale} onChange={setLocale} />
 
       <div>

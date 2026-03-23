@@ -98,6 +98,17 @@ export function CollatorPlayground() {
       result={result}
       code={code}
     >
+      {/* Real-world use cases */}
+      <div className="rounded-xl border border-border bg-zinc-800/50 p-4 -mt-1">
+        <p className="text-xs font-semibold text-accent uppercase tracking-wider mb-2">Why use this?</p>
+        <ul className="space-y-2 text-sm text-zinc-300">
+          <li><span className="text-output font-medium">Sorting user-facing lists</span> — <code className="text-xs font-mono text-zinc-400">.sort()</code> puts &quot;ä&quot; after &quot;z&quot; in German, but Collator sorts it correctly next to &quot;a&quot;.</li>
+          <li><span className="text-output font-medium">Natural number sorting</span> — With <code className="text-xs font-mono text-zinc-400">numeric: true</code>, &quot;file2&quot; sorts before &quot;file10&quot; instead of after it. No more regex hacks.</li>
+          <li><span className="text-output font-medium">Accent-insensitive search</span> — With <code className="text-xs font-mono text-zinc-400">sensitivity: &quot;base&quot;</code>, searching &quot;cafe&quot; matches &quot;café&quot;. Replaces custom normalize + strip-diacritics functions.</li>
+          <li><span className="text-output font-medium">Case-aware sorting</span> — Control whether &quot;A&quot; sorts before &quot;a&quot; or vice versa, per locale convention.</li>
+        </ul>
+      </div>
+
       <LocalePicker value={locale} onChange={setLocale} />
 
       <OptionControl label="Mode" type="select" options={modeOptions} value={mode} onChange={setMode} />

@@ -24,6 +24,13 @@ const examples: Example[] = [
     }).format(new Date(2026, 2, 21)),
   },
   {
+    locale: "es-MX",
+    label: "Spanish (Mexico)",
+    output: new Intl.DateTimeFormat("es-MX", {
+      dateStyle: "long",
+    }).format(new Date(2026, 2, 21)),
+  },
+  {
     locale: "ja-JP",
     label: "Japanese",
     output: new Intl.DateTimeFormat("ja-JP", {
@@ -34,20 +41,6 @@ const examples: Example[] = [
     locale: "ar-EG",
     label: "Arabic (Egypt)",
     output: new Intl.DateTimeFormat("ar-EG", {
-      dateStyle: "long",
-    }).format(new Date(2026, 2, 21)),
-  },
-  {
-    locale: "de-DE",
-    label: "German",
-    output: new Intl.DateTimeFormat("de-DE", {
-      dateStyle: "long",
-    }).format(new Date(2026, 2, 21)),
-  },
-  {
-    locale: "ko-KR",
-    label: "Korean",
-    output: new Intl.DateTimeFormat("ko-KR", {
       dateStyle: "long",
     }).format(new Date(2026, 2, 21)),
   },
